@@ -1,0 +1,372 @@
+{
+  "packId": "world-01-safari-beginnings",
+  "version": 1,
+  "levels": [
+    {
+      "id": "L001",
+      "world": 1,
+      "name": "Hello Cub",
+      "board": {
+        "rows": 3,
+        "cols": 3,
+        "tiles": [
+          { "r": 0, "c": 0, "piece": "A1", "rotation": 90 },
+          { "r": 0, "c": 1, "piece": "A2", "rotation": 180 },
+          { "r": 0, "c": 2, "piece": "A3", "rotation": 0 },
+          { "r": 1, "c": 0, "piece": "A4", "rotation": 270 },
+          { "r": 1, "c": 1, "piece": "A5", "rotation": 90 },
+          { "r": 1, "c": 2, "piece": "A6", "rotation": 180 },
+          { "r": 2, "c": 0, "piece": "A7", "rotation": 0 },
+          { "r": 2, "c": 1, "piece": "A8", "rotation": 270 },
+          { "r": 2, "c": 2, "piece": "A9", "rotation": 90 }
+        ]
+      },
+      "moveLimit": 10,
+      "timeLimitSec": 0,
+      "target": { "animal": "Lion Cub", "patternId": "lion_cub_01" },
+      "obstacles": [],
+      "starThresholds": { "threeStar": 5, "twoStar": 8, "oneStar": 10 }
+    },
+    {
+      "id": "L002",
+      "world": 1,
+      "name": "Zebra Zig",
+      "board": {
+        "rows": 3,
+        "cols": 3,
+        "tiles": [
+          { "r": 0, "c": 0, "piece": "B1", "rotation": 180 },
+          { "r": 0, "c": 1, "piece": "B2", "rotation": 90 },
+          { "r": 0, "c": 2, "piece": "B3", "rotation": 270 },
+          { "r": 1, "c": 0, "piece": "B4", "rotation": 180 },
+          { "r": 1, "c": 1, "piece": "B5", "rotation": 0 },
+          { "r": 1, "c": 2, "piece": "B6", "rotation": 90 },
+          { "r": 2, "c": 0, "piece": "B7", "rotation": 270 },
+          { "r": 2, "c": 1, "piece": "B8", "rotation": 180 },
+          { "r": 2, "c": 2, "piece": "B9", "rotation": 90 }
+        ]
+      },
+      "moveLimit": 11,
+      "timeLimitSec": 60,
+      "target": { "animal": "Zebra", "patternId": "zebra_01" },
+      "obstacles": [],
+      "starThresholds": { "threeStar": 6, "twoStar": 9, "oneStar": 11 }
+    },
+    {
+      "id": "L003",
+      "world": 1,
+      "name": "Hippo Hop",
+      "board": {
+        "rows": 3,
+        "cols": 4,
+        "tiles": [
+          { "r": 0, "c": 0, "piece": "C1", "rotation": 90 },
+          { "r": 0, "c": 1, "piece": "C2", "rotation": 180 },
+          { "r": 0, "c": 2, "piece": "C3", "rotation": 270 },
+          { "r": 0, "c": 3, "piece": "C4", "rotation": 0 },
+          { "r": 1, "c": 0, "piece": "C5", "rotation": 180 },
+          { "r": 1, "c": 1, "piece": "C6", "rotation": 90 },
+          { "r": 1, "c": 2, "piece": "C7", "rotation": 0 },
+          { "r": 1, "c": 3, "piece": "C8", "rotation": 270 },
+          { "r": 2, "c": 0, "piece": "C9", "rotation": 90 },
+          { "r": 2, "c": 1, "piece": "C10", "rotation": 180 },
+          { "r": 2, "c": 2, "piece": "C11", "rotation": 270 },
+          { "r": 2, "c": 3, "piece": "C12", "rotation": 90 }
+        ]
+      },
+      "moveLimit": 14,
+      "timeLimitSec": 75,
+      "target": { "animal": "Hippo", "patternId": "hippo_01" },
+      "obstacles": [],
+      "starThresholds": { "threeStar": 7, "twoStar": 11, "oneStar": 14 }
+    },
+    {
+      "id": "L004",
+      "world": 1,
+      "name": "Giraffe Peek",
+      "board": {
+        "rows": 4,
+        "cols": 4,
+        "tiles": [
+          { "r": 0, "c": 0, "piece": "D1", "rotation": 180 },
+          { "r": 0, "c": 1, "piece": "D2", "rotation": 90 },
+          { "r": 0, "c": 2, "piece": "D3", "rotation": 270 },
+          { "r": 0, "c": 3, "piece": "D4", "rotation": 0 },
+          { "r": 1, "c": 0, "piece": "D5", "rotation": 90 },
+          { "r": 1, "c": 1, "piece": "D6", "rotation": 270 },
+          { "r": 1, "c": 2, "piece": "D7", "rotation": 180 },
+          { "r": 1, "c": 3, "piece": "D8", "rotation": 0 },
+          { "r": 2, "c": 0, "piece": "D9", "rotation": 90 },
+          { "r": 2, "c": 1, "piece": "D10", "rotation": 180 },
+          { "r": 2, "c": 2, "piece": "D11", "rotation": 0 },
+          { "r": 2, "c": 3, "piece": "D12", "rotation": 270 },
+          { "r": 3, "c": 0, "piece": "D13", "rotation": 180 },
+          { "r": 3, "c": 1, "piece": "D14", "rotation": 90 },
+          { "r": 3, "c": 2, "piece": "D15", "rotation": 270 },
+          { "r": 3, "c": 3, "piece": "D16", "rotation": 0 }
+        ]
+      },
+      "moveLimit": 18,
+      "timeLimitSec": 90,
+      "target": { "animal": "Giraffe", "patternId": "giraffe_01" },
+      "obstacles": [],
+      "starThresholds": { "threeStar": 10, "twoStar": 14, "oneStar": 18 }
+    },
+    {
+      "id": "L005",
+      "world": 1,
+      "name": "Monkey Swing",
+      "board": {
+        "rows": 4,
+        "cols": 4,
+        "tiles": [
+          { "r": 0, "c": 0, "piece": "E1", "rotation": 270 },
+          { "r": 0, "c": 1, "piece": "E2", "rotation": 180 },
+          { "r": 0, "c": 2, "piece": "E3", "rotation": 90 },
+          { "r": 0, "c": 3, "piece": "E4", "rotation": 0 },
+          { "r": 1, "c": 0, "piece": "E5", "rotation": 180 },
+          { "r": 1, "c": 1, "piece": "E6", "rotation": 90 },
+          { "r": 1, "c": 2, "piece": "E7", "rotation": 0 },
+          { "r": 1, "c": 3, "piece": "E8", "rotation": 270 },
+          { "r": 2, "c": 0, "piece": "E9", "rotation": 90 },
+          { "r": 2, "c": 1, "piece": "E10", "rotation": 0 },
+          { "r": 2, "c": 2, "piece": "E11", "rotation": 270 },
+          { "r": 2, "c": 3, "piece": "E12", "rotation": 180 },
+          { "r": 3, "c": 0, "piece": "E13", "rotation": 0 },
+          { "r": 3, "c": 1, "piece": "E14", "rotation": 270 },
+          { "r": 3, "c": 2, "piece": "E15", "rotation": 180 },
+          { "r": 3, "c": 3, "piece": "E16", "rotation": 90 }
+        ]
+      },
+      "moveLimit": 19,
+      "timeLimitSec": 100,
+      "target": { "animal": "Monkey", "patternId": "monkey_01" },
+      "obstacles": [
+        {
+          "type": "lockedTile",
+          "positions": [{ "r": 1, "c": 1 }, { "r": 2, "c": 2 }]
+        }
+      ],
+      "starThresholds": { "threeStar": 11, "twoStar": 15, "oneStar": 19 }
+    },
+    {
+      "id": "L006",
+      "world": 1,
+      "name": "Croc Snap",
+      "board": {
+        "rows": 4,
+        "cols": 4,
+        "tiles": [
+          { "r": 0, "c": 0, "piece": "F1", "rotation": 90 },
+          { "r": 0, "c": 1, "piece": "F2", "rotation": 180 },
+          { "r": 0, "c": 2, "piece": "F3", "rotation": 270 },
+          { "r": 0, "c": 3, "piece": "F4", "rotation": 0 },
+          { "r": 1, "c": 0, "piece": "F5", "rotation": 270 },
+          { "r": 1, "c": 1, "piece": "F6", "rotation": 0 },
+          { "r": 1, "c": 2, "piece": "F7", "rotation": 90 },
+          { "r": 1, "c": 3, "piece": "F8", "rotation": 180 },
+          { "r": 2, "c": 0, "piece": "F9", "rotation": 180 },
+          { "r": 2, "c": 1, "piece": "F10", "rotation": 270 },
+          { "r": 2, "c": 2, "piece": "F11", "rotation": 0 },
+          { "r": 2, "c": 3, "piece": "F12", "rotation": 90 },
+          { "r": 3, "c": 0, "piece": "F13", "rotation": 0 },
+          { "r": 3, "c": 1, "piece": "F14", "rotation": 90 },
+          { "r": 3, "c": 2, "piece": "F15", "rotation": 180 },
+          { "r": 3, "c": 3, "piece": "F16", "rotation": 270 }
+        ]
+      },
+      "moveLimit": 20,
+      "timeLimitSec": 110,
+      "target": { "animal": "Crocodile", "patternId": "crocodile_01" },
+      "obstacles": [
+        {
+          "type": "fogTile",
+          "positions": [{ "r": 0, "c": 3 }, { "r": 1, "c": 3 }, { "r": 2, "c": 3 }]
+        }
+      ],
+      "starThresholds": { "threeStar": 12, "twoStar": 16, "oneStar": 20 }
+    },
+    {
+      "id": "L007",
+      "world": 1,
+      "name": "Elephant Echo",
+      "board": {
+        "rows": 4,
+        "cols": 5,
+        "tiles": [
+          { "r": 0, "c": 0, "piece": "G1", "rotation": 180 },
+          { "r": 0, "c": 1, "piece": "G2", "rotation": 270 },
+          { "r": 0, "c": 2, "piece": "G3", "rotation": 90 },
+          { "r": 0, "c": 3, "piece": "G4", "rotation": 0 },
+          { "r": 0, "c": 4, "piece": "G5", "rotation": 180 },
+          { "r": 1, "c": 0, "piece": "G6", "rotation": 90 },
+          { "r": 1, "c": 1, "piece": "G7", "rotation": 0 },
+          { "r": 1, "c": 2, "piece": "G8", "rotation": 270 },
+          { "r": 1, "c": 3, "piece": "G9", "rotation": 180 },
+          { "r": 1, "c": 4, "piece": "G10", "rotation": 90 },
+          { "r": 2, "c": 0, "piece": "G11", "rotation": 0 },
+          { "r": 2, "c": 1, "piece": "G12", "rotation": 180 },
+          { "r": 2, "c": 2, "piece": "G13", "rotation": 90 },
+          { "r": 2, "c": 3, "piece": "G14", "rotation": 270 },
+          { "r": 2, "c": 4, "piece": "G15", "rotation": 0 },
+          { "r": 3, "c": 0, "piece": "G16", "rotation": 90 },
+          { "r": 3, "c": 1, "piece": "G17", "rotation": 270 },
+          { "r": 3, "c": 2, "piece": "G18", "rotation": 180 },
+          { "r": 3, "c": 3, "piece": "G19", "rotation": 0 },
+          { "r": 3, "c": 4, "piece": "G20", "rotation": 90 }
+        ]
+      },
+      "moveLimit": 24,
+      "timeLimitSec": 120,
+      "target": { "animal": "Elephant", "patternId": "elephant_01" },
+      "obstacles": [
+        { "type": "oneWaySwap", "direction": "right" }
+      ],
+      "starThresholds": { "threeStar": 14, "twoStar": 19, "oneStar": 24 }
+    },
+    {
+      "id": "L008",
+      "world": 1,
+      "name": "Rhino Rally",
+      "board": {
+        "rows": 5,
+        "cols": 5,
+        "tiles": [
+          { "r": 0, "c": 0, "piece": "H1", "rotation": 90 },
+          { "r": 0, "c": 1, "piece": "H2", "rotation": 180 },
+          { "r": 0, "c": 2, "piece": "H3", "rotation": 270 },
+          { "r": 0, "c": 3, "piece": "H4", "rotation": 0 },
+          { "r": 0, "c": 4, "piece": "H5", "rotation": 90 },
+          { "r": 1, "c": 0, "piece": "H6", "rotation": 180 },
+          { "r": 1, "c": 1, "piece": "H7", "rotation": 0 },
+          { "r": 1, "c": 2, "piece": "H8", "rotation": 90 },
+          { "r": 1, "c": 3, "piece": "H9", "rotation": 270 },
+          { "r": 1, "c": 4, "piece": "H10", "rotation": 180 },
+          { "r": 2, "c": 0, "piece": "H11", "rotation": 90 },
+          { "r": 2, "c": 1, "piece": "H12", "rotation": 270 },
+          { "r": 2, "c": 2, "piece": "H13", "rotation": 180 },
+          { "r": 2, "c": 3, "piece": "H14", "rotation": 0 },
+          { "r": 2, "c": 4, "piece": "H15", "rotation": 90 },
+          { "r": 3, "c": 0, "piece": "H16", "rotation": 180 },
+          { "r": 3, "c": 1, "piece": "H17", "rotation": 90 },
+          { "r": 3, "c": 2, "piece": "H18", "rotation": 0 },
+          { "r": 3, "c": 3, "piece": "H19", "rotation": 270 },
+          { "r": 3, "c": 4, "piece": "H20", "rotation": 180 },
+          { "r": 4, "c": 0, "piece": "H21", "rotation": 0 },
+          { "r": 4, "c": 1, "piece": "H22", "rotation": 270 },
+          { "r": 4, "c": 2, "piece": "H23", "rotation": 180 },
+          { "r": 4, "c": 3, "piece": "H24", "rotation": 90 },
+          { "r": 4, "c": 4, "piece": "H25", "rotation": 0 }
+        ]
+      },
+      "moveLimit": 27,
+      "timeLimitSec": 140,
+      "target": { "animal": "Rhino", "patternId": "rhino_01" },
+      "obstacles": [
+        {
+          "type": "lockedTile",
+          "positions": [{ "r": 2, "c": 2 }]
+        },
+        {
+          "type": "fogTile",
+          "positions": [{ "r": 0, "c": 0 }, { "r": 0, "c": 1 }, { "r": 1, "c": 0 }]
+        }
+      ],
+      "starThresholds": { "threeStar": 16, "twoStar": 22, "oneStar": 27 }
+    },
+    {
+      "id": "L009",
+      "world": 1,
+      "name": "Flamingo Flow",
+      "board": {
+        "rows": 5,
+        "cols": 5,
+        "tiles": [
+          { "r": 0, "c": 0, "piece": "I1", "rotation": 180 },
+          { "r": 0, "c": 1, "piece": "I2", "rotation": 90 },
+          { "r": 0, "c": 2, "piece": "I3", "rotation": 270 },
+          { "r": 0, "c": 3, "piece": "I4", "rotation": 0 },
+          { "r": 0, "c": 4, "piece": "I5", "rotation": 180 },
+          { "r": 1, "c": 0, "piece": "I6", "rotation": 90 },
+          { "r": 1, "c": 1, "piece": "I7", "rotation": 270 },
+          { "r": 1, "c": 2, "piece": "I8", "rotation": 0 },
+          { "r": 1, "c": 3, "piece": "I9", "rotation": 180 },
+          { "r": 1, "c": 4, "piece": "I10", "rotation": 90 },
+          { "r": 2, "c": 0, "piece": "I11", "rotation": 0 },
+          { "r": 2, "c": 1, "piece": "I12", "rotation": 180 },
+          { "r": 2, "c": 2, "piece": "I13", "rotation": 90 },
+          { "r": 2, "c": 3, "piece": "I14", "rotation": 270 },
+          { "r": 2, "c": 4, "piece": "I15", "rotation": 0 },
+          { "r": 3, "c": 0, "piece": "I16", "rotation": 90 },
+          { "r": 3, "c": 1, "piece": "I17", "rotation": 0 },
+          { "r": 3, "c": 2, "piece": "I18", "rotation": 270 },
+          { "r": 3, "c": 3, "piece": "I19", "rotation": 180 },
+          { "r": 3, "c": 4, "piece": "I20", "rotation": 90 },
+          { "r": 4, "c": 0, "piece": "I21", "rotation": 270 },
+          { "r": 4, "c": 1, "piece": "I22", "rotation": 180 },
+          { "r": 4, "c": 2, "piece": "I23", "rotation": 90 },
+          { "r": 4, "c": 3, "piece": "I24", "rotation": 0 },
+          { "r": 4, "c": 4, "piece": "I25", "rotation": 270 }
+        ]
+      },
+      "moveLimit": 28,
+      "timeLimitSec": 150,
+      "target": { "animal": "Flamingo", "patternId": "flamingo_01" },
+      "obstacles": [
+        { "type": "oneWaySwap", "direction": "up" }
+      ],
+      "starThresholds": { "threeStar": 17, "twoStar": 23, "oneStar": 28 }
+    },
+    {
+      "id": "L010",
+      "world": 1,
+      "name": "Safari Finale",
+      "board": {
+        "rows": 5,
+        "cols": 5,
+        "tiles": [
+          { "r": 0, "c": 0, "piece": "J1", "rotation": 90 },
+          { "r": 0, "c": 1, "piece": "J2", "rotation": 180 },
+          { "r": 0, "c": 2, "piece": "J3", "rotation": 270 },
+          { "r": 0, "c": 3, "piece": "J4", "rotation": 0 },
+          { "r": 0, "c": 4, "piece": "J5", "rotation": 90 },
+          { "r": 1, "c": 0, "piece": "J6", "rotation": 270 },
+          { "r": 1, "c": 1, "piece": "J7", "rotation": 0 },
+          { "r": 1, "c": 2, "piece": "J8", "rotation": 90 },
+          { "r": 1, "c": 3, "piece": "J9", "rotation": 180 },
+          { "r": 1, "c": 4, "piece": "J10", "rotation": 270 },
+          { "r": 2, "c": 0, "piece": "J11", "rotation": 180 },
+          { "r": 2, "c": 1, "piece": "J12", "rotation": 90 },
+          { "r": 2, "c": 2, "piece": "J13", "rotation": 0 },
+          { "r": 2, "c": 3, "piece": "J14", "rotation": 270 },
+          { "r": 2, "c": 4, "piece": "J15", "rotation": 180 },
+          { "r": 3, "c": 0, "piece": "J16", "rotation": 0 },
+          { "r": 3, "c": 1, "piece": "J17", "rotation": 270 },
+          { "r": 3, "c": 2, "piece": "J18", "rotation": 180 },
+          { "r": 3, "c": 3, "piece": "J19", "rotation": 90 },
+          { "r": 3, "c": 4, "piece": "J20", "rotation": 0 },
+          { "r": 4, "c": 0, "piece": "J21", "rotation": 90 },
+          { "r": 4, "c": 1, "piece": "J22", "rotation": 0 },
+          { "r": 4, "c": 2, "piece": "J23", "rotation": 270 },
+          { "r": 4, "c": 3, "piece": "J24", "rotation": 180 },
+          { "r": 4, "c": 4, "piece": "J25", "rotation": 90 }
+        ]
+      },
+      "moveLimit": 30,
+      "timeLimitSec": 165,
+      "target": { "animal": "Safari Collage", "patternId": "safari_collage_01" },
+      "obstacles": [
+        {
+          "type": "lockedTile",
+          "positions": [{ "r": 0, "c": 2 }, { "r": 2, "c": 2 }, { "r": 4, "c": 2 }]
+        },
+        {
+          "type": "fogTile",
+          "positions": [{ "r": 1, "c": 1 }, { "r": 1, "c": 3 }, { "r": 3, "c": 1 }, { "r": 3, "c": 3 }]
+        },
+        { "type": "oneWaySwap", "direction": "left" }
+      ],
+      "starThresholds": { "threeStar": 18, "twoStar": 24, "oneStar": 30 }
+    }
+  ]
+}

@@ -1,0 +1,197 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://blackadderat.github.io/shapeshiftsafari/level-schema.json",
+  "title": "ShapeShiftSafariLevel",
+  "description": "Schema for a single puzzle level.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "world",
+    "name",
+    "board",
+    "moveLimit",
+    "timeLimitSec",
+    "target",
+    "obstacles",
+    "starThresholds"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^L[0-9]{3}$"
+    },
+    "world": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 99
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 64
+    },
+    "board": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "rows",
+        "cols",
+        "tiles"
+      ],
+      "properties": {
+        "rows": {
+          "type": "integer",
+          "minimum": 3,
+          "maximum": 8
+        },
+        "cols": {
+          "type": "integer",
+          "minimum": 3,
+          "maximum": 8
+        },
+        "tiles": {
+          "type": "array",
+          "minItems": 9,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "r",
+              "c",
+              "piece",
+              "rotation"
+            ],
+            "properties": {
+              "r": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "c": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "piece": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 16
+              },
+              "rotation": {
+                "type": "integer",
+                "enum": [
+                  0,
+                  90,
+                  180,
+                  270
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    "moveLimit": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 200
+    },
+    "timeLimitSec": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 3600
+    },
+    "target": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "animal",
+        "patternId"
+      ],
+      "properties": {
+        "animal": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 32
+        },
+        "patternId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 32
+        }
+      }
+    },
+    "obstacles": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "type"
+        ],
+        "properties": {
+          "type": {
+            "type": "string",
+            "enum": [
+              "lockedTile",
+              "fogTile",
+              "oneWaySwap"
+            ]
+          },
+          "positions": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "r",
+                "c"
+              ],
+              "properties": {
+                "r": {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                "c": {
+                  "type": "integer",
+                  "minimum": 0
+                }
+              }
+            }
+          },
+          "direction": {
+            "type": "string",
+            "enum": [
+              "up",
+              "down",
+              "left",
+              "right"
+            ]
+          }
+        }
+      }
+    },
+    "starThresholds": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "threeStar",
+        "twoStar",
+        "oneStar"
+      ],
+      "properties": {
+        "threeStar": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "twoStar": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "oneStar": {
+          "type": "integer",
+          "minimum": 1
+        }
+      }
+    }
+  }
+}

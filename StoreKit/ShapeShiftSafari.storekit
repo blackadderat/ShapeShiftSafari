@@ -1,0 +1,74 @@
+{
+  "identifier" : "D2E4AC4A-44E2-4E92-8E4B-B4926FF4C2C1",
+  "nonRenewingSubscriptions" : [],
+  "products" : [
+    {
+      "displayPrice" : "5.99",
+      "familyShareable" : false,
+      "internalID" : "3B72E42A-A5F2-462D-BCC0-604DAA4C6541",
+      "localizations" : [
+        {
+          "description" : "Unlock all core worlds and levels permanently.",
+          "displayName" : "Full Unlock",
+          "locale" : "en_US"
+        }
+      ],
+      "productID" : "com.blackadderat.shapeshiftsafari.fullunlock",
+      "referenceName" : "Full Unlock",
+      "type" : "NonConsumable"
+    },
+    {
+      "displayPrice" : "2.99",
+      "familyShareable" : false,
+      "internalID" : "CC89AC5F-26CA-4E1D-959D-8D56D3A2EC2A",
+      "localizations" : [
+        {
+          "description" : "Starter cosmetic bundle with themes, stickers, and trails.",
+          "displayName" : "Starter Cosmetic Pack",
+          "locale" : "en_US"
+        }
+      ],
+      "productID" : "com.blackadderat.shapeshiftsafari.cosmetic.starterpack",
+      "referenceName" : "Starter Cosmetic Pack",
+      "type" : "NonConsumable"
+    },
+    {
+      "displayPrice" : "2.99",
+      "familyShareable" : false,
+      "internalID" : "A89F68ED-EE67-4D68-8CB5-9B8DE5E6A7EA",
+      "localizations" : [
+        {
+          "description" : "Monthly pass with new level packs and seasonal cosmetic rewards.",
+          "displayName" : "Family Pass Monthly",
+          "locale" : "en_US"
+        }
+      ],
+      "productID" : "com.blackadderat.shapeshiftsafari.familypass.monthly",
+      "referenceName" : "Family Pass Monthly",
+      "recurringSubscriptionPeriod" : "P1M",
+      "subscriptionGroupID" : "63A31C18-28F9-4DEE-B272-E9F607D8A468",
+      "type" : "AutoRenewableSubscription"
+    }
+  ],
+  "settings" : {
+    "_applicationInternalID" : "50CCB80A-D4D4-4A1D-9533-2A97D3E48D57",
+    "_developerTeamID" : "BLACKADD1",
+    "_lastSynchronizedDate" : 764121600
+  },
+  "subscriptionGroups" : [
+    {
+      "id" : "63A31C18-28F9-4DEE-B272-E9F607D8A468",
+      "localizations" : [
+        {
+          "locale" : "en_US",
+          "name" : "Family Pass"
+        }
+      ],
+      "name" : "Family Pass"
+    }
+  ],
+  "version" : {
+    "major" : 2,
+    "minor" : 0
+  }
+}
